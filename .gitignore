@@ -1,0 +1,6 @@
+bin/
+obj/
+credentials.json
+TokensGmail/
+token.json/
+ 

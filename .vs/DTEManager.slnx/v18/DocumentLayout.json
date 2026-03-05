@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Fernando Alas\\Desktop\\DTEManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{859AB413-DA2C-FAC6-4DC9-F859A9165B76}|DTEManager.UI\\DTEManager.UI.csproj|c:\\users\\fernando alas\\desktop\\dtemanager\\dtemanager.ui\\viewmodels\\procesardteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{859AB413-DA2C-FAC6-4DC9-F859A9165B76}|DTEManager.UI\\DTEManager.UI.csproj|solutionrelative:dtemanager.ui\\viewmodels\\procesardteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE071BD-E174-44B2-B04B-963E007A470E}|DTEManager.Services\\DTEManager.Services.csproj|c:\\users\\fernando alas\\desktop\\dtemanager\\dtemanager.services\\providers\\proveedorgmail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE071BD-E174-44B2-B04B-963E007A470E}|DTEManager.Services\\DTEManager.Services.csproj|solutionrelative:dtemanager.services\\providers\\proveedorgmail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{859AB413-DA2C-FAC6-4DC9-F859A9165B76}|DTEManager.UI\\DTEManager.UI.csproj|c:\\users\\fernando alas\\desktop\\dtemanager\\dtemanager.ui\\views\\procesardteview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{859AB413-DA2C-FAC6-4DC9-F859A9165B76}|DTEManager.UI\\DTEManager.UI.csproj|solutionrelative:dtemanager.ui\\views\\procesardteview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{859AB413-DA2C-FAC6-4DC9-F859A9165B76}|DTEManager.UI\\DTEManager.UI.csproj|c:\\users\\fernando alas\\desktop\\dtemanager\\dtemanager.ui\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{859AB413-DA2C-FAC6-4DC9-F859A9165B76}|DTEManager.UI\\DTEManager.UI.csproj|solutionrelative:dtemanager.ui\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE071BD-E174-44B2-B04B-963E007A470E}|DTEManager.Services\\DTEManager.Services.csproj|c:\\users\\fernando alas\\desktop\\dtemanager\\dtemanager.services\\dteparserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE071BD-E174-44B2-B04B-963E007A470E}|DTEManager.Services\\DTEManager.Services.csproj|solutionrelative:dtemanager.services\\dteparserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProcesarDteViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Fernando Alas\\Desktop\\DTEManager\\DTEManager.UI\\ViewModels\\ProcesarDteViewModel.cs",
+              "RelativeDocumentMoniker": "DTEManager.UI\\ViewModels\\ProcesarDteViewModel.cs",
+              "ToolTip": "C:\\Users\\Fernando Alas\\Desktop\\DTEManager\\DTEManager.UI\\ViewModels\\ProcesarDteViewModel.cs",
+              "RelativeToolTip": "DTEManager.UI\\ViewModels\\ProcesarDteViewModel.cs",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAcwNUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T04:31:41.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Fernando Alas\\Desktop\\DTEManager\\DTEManager.UI\\ViewModels\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "DTEManager.UI\\ViewModels\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\Fernando Alas\\Desktop\\DTEManager\\DTEManager.UI\\ViewModels\\RelayCommand.cs",
+              "RelativeToolTip": "DTEManager.UI\\ViewModels\\RelayCommand.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA2wCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T04:46:43.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProcesarDteView.xaml",
+              "DocumentMoniker": "C:\\Users\\Fernando Alas\\Desktop\\DTEManager\\DTEManager.UI\\Views\\ProcesarDteView.xaml",
+              "RelativeDocumentMoniker": "DTEManager.UI\\Views\\ProcesarDteView.xaml",
+              "ToolTip": "C:\\Users\\Fernando Alas\\Desktop\\DTEManager\\DTEManager.UI\\Views\\ProcesarDteView.xaml",
+              "RelativeToolTip": "DTEManager.UI\\Views\\ProcesarDteView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-05T04:32:05.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProveedorGmail.cs",
+              "DocumentMoniker": "C:\\Users\\Fernando Alas\\Desktop\\DTEManager\\DTEManager.Services\\Providers\\ProveedorGmail.cs",
+              "RelativeDocumentMoniker": "DTEManager.Services\\Providers\\ProveedorGmail.cs",
+              "ToolTip": "C:\\Users\\Fernando Alas\\Desktop\\DTEManager\\DTEManager.Services\\Providers\\ProveedorGmail.cs",
+              "RelativeToolTip": "DTEManager.Services\\Providers\\ProveedorGmail.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAcwLgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T04:17:29.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DteParserService.cs",
+              "DocumentMoniker": "C:\\Users\\Fernando Alas\\Desktop\\DTEManager\\DTEManager.Services\\DteParserService.cs",
+              "RelativeDocumentMoniker": "DTEManager.Services\\DteParserService.cs",
+              "ToolTip": "C:\\Users\\Fernando Alas\\Desktop\\DTEManager\\DTEManager.Services\\DteParserService.cs",
+              "RelativeToolTip": "DTEManager.Services\\DteParserService.cs",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:24:39.733Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

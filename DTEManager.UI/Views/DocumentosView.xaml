@@ -1,0 +1,9 @@
+﻿<UserControl x:Class="DTEManager.UI.Views.DocumentosView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <StackPanel Margin="20">
+        <TextBlock Text="Gestión de Cuentas" FontSize="24" FontWeight="Bold" Margin="0,0,0,20" />
+        <TextBlock Text="{Binding Info}" FontSize="14" />
+    </StackPanel>
+</UserControl>

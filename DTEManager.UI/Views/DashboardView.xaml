@@ -1,0 +1,48 @@
+﻿<UserControl x:Class="DTEManager.UI.Views.DashboardView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:lvc="clr-namespace:LiveChartsCore.SkiaSharpView.WPF;assembly=LiveChartsCore.SkiaSharpView.WPF">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="20">
+            <TextBlock Text="Dashboard" FontSize="24" FontWeight="Bold" Margin="0,0,0,20" />
+
+            <!-- Tarjetas resumen -->
+            <WrapPanel Margin="0,0,0,20">
+                <Border Background="#1976D2" CornerRadius="8" Padding="20" Margin="0,0,15,0" MinWidth="180">
+                    <StackPanel>
+                        <TextBlock Text="Total DTEs" Foreground="White" FontSize="14" />
+                        <TextBlock Text="{Binding TotalDtes}" Foreground="White" FontSize="32" FontWeight="Bold" />
+                    </StackPanel>
+                </Border>
+                <Border Background="#388E3C" CornerRadius="8" Padding="20" MinWidth="180">
+                    <StackPanel>
+                        <TextBlock Text="Emisores" Foreground="White" FontSize="14" />
+                        <TextBlock Text="{Binding TotalEmisores}" Foreground="White" FontSize="32" FontWeight="Bold" />
+                    </StackPanel>
+                </Border>
+            </WrapPanel>
+
+            <!-- Gráficos -->
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="0" Margin="0,0,10,0">
+                    <TextBlock Text="DTEs por Tipo" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,10" />
+                    <lvc:PieChart Series="{Binding SeriesPorTipo}" Height="300" />
+                </StackPanel>
+
+                <StackPanel Grid.Column="1" Margin="10,0,0,0">
+                    <TextBlock Text="Top Emisores" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,10" />
+                    <lvc:CartesianChart Series="{Binding SeriesPorEmisor}"
+                                        XAxes="{Binding EmisorXAxes}"
+                                        YAxes="{Binding EmisorYAxes}"
+                                        Height="300" />
+                </StackPanel>
+            </Grid>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

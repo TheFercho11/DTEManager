@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\DTEManager.Core\DTEManager.Core.csproj" />
+		<ProjectReference Include="..\DTEManager.Data\DTEManager.Data.csproj" />
+	</ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="Google.Apis.Gmail.v1" Version="1.73.0.4029" />
+		<PackageReference Include="Google.Apis.Auth" Version="1.73.0" />
+		<PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.3" />
+		<PackageReference Include="MailKit" Version="4.15.0" />
+	</ItemGroup>
+</Project>

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DTEManager.Core/DTEManager.Core.csproj" Id="5be2c932-8779-47bc-9a5d-60ec3026a61c" />
+  <Project Path="DTEManager.Data/DTEManager.Data.csproj" Id="81efc21e-6173-43db-9da8-a8e6f2695ef7" />
+  <Project Path="DTEManager.Services/DTEManager.Services.csproj" Id="abe071bd-e174-44b2-b04b-963e007a470e" />
+  <Project Path="DTEManager.UI/DTEManager.UI.csproj" />
+</Solution>
